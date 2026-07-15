@@ -6,4 +6,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="wwwroot\images\uploads\" />
+    <Folder Include="wwwroot\images\ui\" />
+  </ItemGroup>
+
 </Project>

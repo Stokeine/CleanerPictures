@@ -1,4 +1,25 @@
-﻿@import "tailwindcss";
+﻿@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Krona+One&display=swap');
+@import "tailwindcss";
 @plugin "daisyui";
+@source "../**/*.cshtml";
 body {
+}
+
+@theme {
+    --font-sans: 'Comfortaa', ui-sans-serif, system-ui, sans-serif;
+    --font-titre: 'Krona One', sans-serif;
+}
+
+@keyframes spinSlow3D {
+    from {
+        transform: rotateY(0deg);
+    }
+
+    to {
+        transform: rotateY(360deg);
+    }
+}
+
+.animate-spin-slow-3d {
+    animation: spinSlow3D 20s linear infinite;
 }
