@@ -1,4 +1,4 @@
-﻿@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Krona+One&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet');
 @import "tailwindcss";
 @plugin "daisyui";
 @source "../**/*.cshtml";
@@ -6,11 +6,11 @@ body {
 }
 
 @theme {
-    --font-sans: 'Comfortaa', ui-sans-serif, system-ui, sans-serif;
-    --font-titre: 'Krona One', sans-serif;
+    --font-sans: 'Open Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-titre: 'Alfa Slab One', cursive;
 }
 
-@keyframes spinSlow3D {
+@keyframes spin3D {
     from {
         transform: rotateY(0deg);
     }
@@ -21,5 +21,5 @@ body {
 }
 
 .animate-spin-slow-3d {
-    animation: spinSlow3D 20s linear infinite;
+    animation: spin3D 20s ease-in-out infinite;
 }
