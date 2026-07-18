@@ -2,7 +2,14 @@
 @import "tailwindcss";
 @plugin "daisyui";
 @source "../**/*.cshtml";
-body {
+
+@plugin "daisyui/theme" {
+    name: "ClearerPicturesTheme";
+    default: true;
+    color-scheme: light;
+    --color-primary: #abab9e;
+    --color-secondary: #2b2b23;
+    --color-accent: #c87900;
 }
 
 @theme {
@@ -10,16 +17,5 @@ body {
     --font-titre: 'Alfa Slab One', cursive;
 }
 
-@keyframes spin3D {
-    from {
-        transform: rotateY(0deg);
-    }
-
-    to {
-        transform: rotateY(360deg);
-    }
-}
-
-.animate-spin-slow-3d {
-    animation: spin3D 20s ease-in-out infinite;
+body {
 }

@@ -123,6 +123,9 @@
   <data name="MainPage_MakeYourPictures" xml:space="preserve">
     <value>MAKE YOUR PICTURES</value>
   </data>
+  <data name="MainPage_TryForFree" xml:space="preserve">
+    <value>TRY IT FOR FREE</value>
+  </data>
   <data name="Navbar_HowItWorks" xml:space="preserve">
     <value>How it works</value>
   </data>

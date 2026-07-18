@@ -5,28 +5,18 @@
 }
 
 <div>
-    <div class="relative flex flex-col justify-center h-screen items-start md:items-center text-6xl lg:text-8xl xl:text-9xl select-none">
-
-@*         <div class="absolute z-10 w-60 h-60 lg:w-110 h-175 pointer-events-none [perspective:1000px] blur-lg">
-            <div class="w-full h-full [transform-style:preserve-3d] animate-spin-slow-3d">
-                <div class="relative w-full h-full -rotate-25 [transform-style:preserve-3d] shadow-xl/75 rounded-2xl">
-
-                    <!-- Face Avant -->
-                    <div class="absolute inset-0 backface-hidden">
-                        <img src="~/images/ui/imagesTest1.jpg" alt="Avant" class="w-full h-full object-cover rounded-2xl" />
-                    </div>
-
-                  
-                </div>
-            </div>
-        </div> *@
-
+    <div class="relative flex flex-col justify-center h-screen items-start md:items-center text-4xl lg:text-8xl xl:text-9xl select-none">
         <span class="relative z-10 drop-shadow-lg font-titre">
             @Localizer["MainPage_MakeYourPictures"]
         </span>
-        <span class="relative z-10 drop-shadow-lg font-titre">
+        <span class="relative z-10 drop-shadow-lg font-titre ">
             @Localizer["MainPage_Clearer"]
         </span>
-
+        <button class="btn btn-secondary btn-md m-4 lg:btn-lg m-8 btn-outline">
+            <i class="ph ph-arrow-elbow-down-right"></i>
+            @Localizer["MainPage_TryForFree"]
+        </button>
     </div>
+    <div class="divider divider-secondary">Secondary</div>
+    <partial name="_ShowDifference" />
 </div>
