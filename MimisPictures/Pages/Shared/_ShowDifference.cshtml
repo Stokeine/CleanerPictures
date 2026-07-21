@@ -1,9 +1,18 @@
-﻿<div class="h-[32rem] lg:h-[64rem] bg-secondary text-primary flex justify-between items-center px-8 lg:px-16">
-    <div class="font-titre text-9xl">
-        <p>SEE FOR</p>
-        <p>YOURSELF</p>
+﻿<div class="min-h-[32rem] h-auto xl:h-[64rem] py-12 xl:py-0 bg-secondary text-primary flex flex-col xl:flex-row justify-between items-center px-8 xl:px-16 gap-10 xl:gap-0 rounded-t-[8vw]">
+    <div class="font-titre text-5xl md:text-7xl lg:text-9xl select-none">
+        <p>@Localizer["MainPage_SeeFor"]</p>
+        <p>@Localizer["MainPage_Yourself"]</p>
+        <div>
+            <p class="font-sans text-lg">
+                @Localizer["MainPage_Description"]
+            </p>
+            <a asp-page="/HowItWorks" class="btn btn-accent btn-lg font-sans">
+                <i class="ph ph-arrow-elbow-down-right"></i>
+                @Localizer["MainPage_MoreWorks"]
+            </a>
+        </div>
     </div>
-    <div class="w-full lg:w-1/2 flex justify-end">
+    <div class="w-full xl:w-1/2 flex justify-center xl:justify-end mt-8 lg:mt-0">
         <figure class="diff aspect-16/9 shadow-lg rounded-xl" tabindex="0">
             <div class="diff-item-1" role="img" tabindex="0">
                 <img alt="daisy" src="~/images/ui/imagesTest1.jpg" />

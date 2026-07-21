@@ -6,8 +6,8 @@
             </div>
             <ul tabindex="-1"
                 class="menu menu-lg dropdown-content bg-base-100 text-6xl rounded-box z-1 mt-3 w-52 p-2 shadow gap-3 -font-sans">
-                <li><a>@Localizer["Navbar_HowItWorks"]</a></li>
-                <li><a>@Localizer["Navbar_Pricing"]</a></li>
+                <li><a asp-page="/HowItWorks">@Localizer["Navbar_HowItWorks"]</a></li>
+                <li><a asp-page="/Pricing">@Localizer["Navbar_Pricing"]</a></li>
             </ul>
         </div>
         <a href="/Index" class="absolute left-1/2 -translate-x-1/2 lg:static lg:translate-x-0 m-3">
@@ -16,8 +16,8 @@
     </div>
     <div class="navbar-center hidden lg:flex absolute left-1/2 -translate-x-1/2 -font-sans">
         <ul class="menu menu-horizontal gap-16 text-lg px-1">
-            <li><a>@Localizer["Navbar_HowItWorks"]</a></li>
-            <li><a>@Localizer["Navbar_Pricing"]</a></li>
+            <li><a asp-page="/HowItWorks">@Localizer["Navbar_HowItWorks"]</a></li>
+            <li><a asp-page="/Pricing">@Localizer["Navbar_Pricing"]</a></li>
         </ul>
     </div>
 </div>
