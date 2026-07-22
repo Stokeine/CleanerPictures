@@ -2,3 +2,61 @@
 @model MimisPictures.Pages.ImprovePicturesModel
 @{
 }
+<div class="relative flex flex-col justify-center h-screen items-start md:items-center">
+    <div class="p-6">
+        <h1 class="text-2xl font-bold mb-4">Téléverser une image</h1>
+
+        <!-- Message feedback -->
+        @if (!string.IsNullOrEmpty(Model.Message))
+        {
+            <div class="alert alert-info mb-4">
+                <span>@Model.Message</span>
+            </div>
+        }
+
+        <form method="post" enctype="multipart/form-data" class="flex flex-col gap-6">
+
+            <!-- Zone de sélection -->
+            <div class="form-control w-full max-w-xs">
+                <label class="label">
+                    <span class="label-text">Choisissez votre image</span>
+                </label>
+                <input type="file" id="imageInput" asp-for="UploadedImage" class="file-input file-input-bordered file-input-primary w-full max-w-xs" accept="image/png, image/jpeg, image/jpg" />
+            </div>
+
+            <!-- Zone d'aperçu -->
+            <div id="previewZone" class="hidden flex flex-col gap-2 border-2 border-dashed border-base-300 p-4 rounded-box max-w-sm items-center">
+                <span class="text-sm text-base-content/70">Aperçu de l'image :</span>
+                <img id="imagePreview" class="max-w-full h-auto rounded-lg shadow-md" alt="Aperçu" />
+            </div>
+
+            <button type="submit" class="btn btn-primary w-full max-w-xs">Confirmer et Envoyer</button>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const fileInput = document.getElementById('imageInput');
+        const previewZone = document.getElementById('previewZone');
+        const imagePreview = document.getElementById('imagePreview');
+
+        fileInput.addEventListener('change', function(event) {
+            const file = event.target.files[0];
+
+            if (file) {
+                const reader = new FileReader();
+
+                reader.onload = function(e) {
+                    imagePreview.src = e.target.result;
+                    previewZone.classList.remove('hidden');
+                }
+
+                reader.readAsDataURL(file);
+            } else {
+                previewZone.classList.add('hidden');
+                imagePreview.src = '';
+            }
+        });
+    </script>
+}
